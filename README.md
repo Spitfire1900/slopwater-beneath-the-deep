@@ -1,10 +1,10 @@
+![Slopwater: Beneath the Deep](media/keyart.jpg)
+
 # Slopwater: Beneath the Deep
 
 A first-person horror game that runs in the browser from a single file.
 
-November 1986. Sounding Station Four has not answered for nine days, and your sister was on the crew. Whatever is still down there has no eyes. It hunts by sound, and it has learned to talk.
-
-![It stops in front of you and listens](media/listening.jpg)
+November 1986. Sounding Station Four has not answered for nine days, and your sister was on the crew. You are going down alone. Keep quiet.
 
 ## Play
 
@@ -14,7 +14,7 @@ Or download [`index.html`](index.html) and open it. Nothing to install, no serve
 
 It needs a desktop browser with WebGL 2, a keyboard and a mouse. It has been tested in Chrome only.
 
-**Contains:** jump scares, flashing lights (there is a setting to reduce them), bodies, and the death of a family member.
+**Contains:** jump scares, flashing lights (there is a setting to reduce them), bodies, and themes of grief.
 
 | Key | |
 | --- | --- |
@@ -29,9 +29,7 @@ It needs a desktop browser with WebGL 2, a keyboard and a mouse. It has been tes
 | T | Answer |
 | Tab | Notes, reels, map |
 
-There are three difficulty levels, autosaves, subtitles and five endings.
-
-![The main corridor](media/corridor.jpg)
+There are three difficulty levels, autosaves, subtitles and more than one ending.
 
 ## Build
 
@@ -42,9 +40,9 @@ npm run build
 
 This writes `index.html`, with the code, voices and fonts inside it.
 
-- `src/` is the game. `decks.js` has the maps and scripted events, `ai.js` the creature, `foley.js` the footsteps and handling sounds, `story.js` the written text (spoilers).
+- `src/` is the game. `decks.js` has the maps and scripted events, `ai.js` what hunts you, `foley.js` the footsteps and handling sounds, `story.js` the written text (spoilers).
 - `voice/` has the spoken lines and the scripts that render them. The finished audio is included, so you only need this to change a line.
-- `tools/` has the test scripts, including a bot that plays the game: `node tools/play.mjs <cut|quiet|transmit> <gentle|standard|cruel> <speed>`. They expect Chrome at `/usr/bin/google-chrome`.
+- `tools/` has the test scripts, including a bot that plays the game (`play.mjs`), and `keyart.mjs`, which renders the banner above. They expect Chrome at `/usr/bin/google-chrome`.
 
 To change a spoken line, edit `voice/lines.json`, then:
 
