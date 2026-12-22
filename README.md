@@ -61,7 +61,7 @@ python3 pack.py
 
 ## Licence
 
-Copyright (C) 2026 Spitfire1900. Licensed under the [GNU General Public License, version 3](LICENSE) only. There is no warranty.
+Copyright (C) 2026 Kyle Gottfried. Licensed under the [GNU General Public License, version 3](LICENSE), or (at your option) any later version. There is no warranty.
 
 The fonts, voices and three.js keep their own licences, listed in [THIRD_PARTY.md](THIRD_PARTY.md).
 
