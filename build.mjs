@@ -1,0 +1,8 @@
+// Bundles everything (three.js, voices, fonts) into one self-contained HTML file that runs by double-click.
+import { build } from 'esbuild'; import fs from 'node:fs';
+const f = (p, fam, w) => `@font-face{font-family:"${fam}";font-weight:${w};font-display:block;src:url(data:font/woff2;base64,${fs.readFileSync(`node_modules/@fontsource/${p}`).toString('base64')}) format("woff2")}`;
+fs.writeFileSync('fonts.json', JSON.stringify({ css: [f('barlow-condensed/files/barlow-condensed-latin-500-normal.woff2', 'Barlow Condensed', 500), f('barlow-condensed/files/barlow-condensed-latin-600-normal.woff2', 'Barlow Condensed', 600), f('barlow-condensed/files/barlow-condensed-latin-700-normal.woff2', 'Barlow Condensed', 700), f('courier-prime/files/courier-prime-latin-400-normal.woff2', 'Courier Prime', 400), f('courier-prime/files/courier-prime-latin-700-normal.woff2', 'Courier Prime', 700), f('reenie-beanie/files/reenie-beanie-latin-400-normal.woff2', 'Reenie Beanie', 400)].join('\n') }));
+const r = await build({ entryPoints: ['src/main.js'], bundle: true, minify: true, format: 'iife', target: 'es2022', write: false, loader: { '.json': 'json' }, legalComments: 'eof' });
+const js = r.outputFiles[0].text.replace(/<\/script/gi, '<\\/script');
+fs.writeFileSync('index.html', `<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slopwater: Beneath the Deep</title><style>body{background:#000}</style></head><body><canvas id="c"></canvas><script>${js}</script></body></html>`);
+console.log('index.html', (fs.statSync('index.html').size / 1e6).toFixed(2), 'MB');

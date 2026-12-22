@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/.."; D=$1; (node tools/dumpsnd.mjs $D > $D.log 2>&1 && python3 tools/ansnd.py $D > $D.an 2>&1) & node tools/walksnd.mjs 0 > $D.walk0 2>&1 & node tools/walksnd.mjs 1 > $D.walk1 2>&1 & wait; cat $D.an $D.walk0 $D.walk1; convert $D/sheet.pgm $D/sheet.png
