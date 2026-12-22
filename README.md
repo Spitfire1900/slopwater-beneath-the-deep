@@ -12,7 +12,9 @@ November 1986. Sounding Station Four has not answered for nine days, and your si
 
 Or download [`index.html`](index.html) and open it. Nothing to install, no server needed. Wear headphones.
 
-It needs a desktop browser with WebGL 2, a keyboard and a mouse. It has been tested in Chrome only.
+On a computer it needs a keyboard, a mouse and a browser with WebGL 2. On an iPhone or iPad, open the link above in Safari and hold it sideways: touch controls appear by themselves. For full screen, use Share, then Add to Home Screen.
+
+It has been tested in desktop Chrome and in WebKit, the engine behind Safari, but not yet on a real iPhone.
 
 **Contains:** jump scares, flashing lights (there is a setting to reduce them), bodies, and themes of grief.
 
@@ -28,6 +30,8 @@ It needs a desktop browser with WebGL 2, a keyboard and a mouse. It has been tes
 | Right click | Hand sonar, once found |
 | T | Answer |
 | Tab | Notes, reels, map |
+
+On a touch screen, your left thumb walks (push further to run), your right thumb looks, and everything else is a button.
 
 There are three difficulty levels, autosaves, subtitles and more than one ending.
 
