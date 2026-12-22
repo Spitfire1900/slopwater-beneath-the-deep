@@ -8,7 +8,9 @@ November 1986. Sounding Station Four has not answered for nine days, and your si
 
 ## Play
 
-Download [`index.html`](index.html) and open it. Nothing to install, no server needed. Wear headphones.
+**[Play it in your browser](https://spitfire1900.github.io/slopwater-beneath-the-deep/)**
+
+Or download [`index.html`](index.html) and open it. Nothing to install, no server needed. Wear headphones.
 
 It needs a desktop browser with WebGL 2, a keyboard and a mouse. It has been tested in Chrome only.
 
@@ -57,6 +59,12 @@ docker run --rm -v "$PWD":/w -w /w slopwater-voices python synth.py
 python3 pack.py
 ```
 
+## Licence
+
+Copyright (C) 2026 Spitfire1900. Licensed under the [GNU General Public License, version 3](LICENSE) only. There is no warranty.
+
+The fonts, voices and three.js keep their own licences, listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
 ## Credits
 
-Everything you see and hear is generated in code, apart from the fonts and the voices. See [THIRD_PARTY.md](THIRD_PARTY.md).
+Everything you see and hear is generated in code, apart from the fonts and the voices.
